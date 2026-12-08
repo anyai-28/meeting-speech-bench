@@ -1,0 +1,348 @@
+{
+  "utterances": [
+    {
+      "meeting": "01-progress",
+      "speaker": "a",
+      "id": "01-progress-00",
+      "same": 0.7597857713699341,
+      "other_voice": "b",
+      "closest_other": 0.6679295301437378
+    },
+    {
+      "meeting": "01-progress",
+      "speaker": "c",
+      "id": "01-progress-01",
+      "same": 0.8827338814735413,
+      "other_voice": "b",
+      "closest_other": 0.5696049928665161
+    },
+    {
+      "meeting": "01-progress",
+      "speaker": "d",
+      "id": "01-progress-03",
+      "same": 0.830186128616333,
+      "other_voice": "c",
+      "closest_other": 0.3842516541481018
+    },
+    {
+      "meeting": "02-retro",
+      "speaker": "a",
+      "id": "02-retro-02",
+      "same": 0.7426050305366516,
+      "other_voice": "b",
+      "closest_other": 0.6710253953933716
+    },
+    {
+      "meeting": "02-retro",
+      "speaker": "b",
+      "id": "02-retro-01",
+      "same": 0.8452744483947754,
+      "other_voice": "a",
+      "closest_other": 0.5509263873100281
+    },
+    {
+      "meeting": "02-retro",
+      "speaker": "c",
+      "id": "02-retro-00",
+      "same": 0.8861731886863708,
+      "other_voice": "b",
+      "closest_other": 0.6401386857032776
+    },
+    {
+      "meeting": "03-review",
+      "speaker": "c",
+      "id": "03-review-00",
+      "same": 0.8692318201065063,
+      "other_voice": "b",
+      "closest_other": 0.639998733997345
+    },
+    {
+      "meeting": "03-review",
+      "speaker": "d",
+      "id": "03-review-01",
+      "same": 0.8467580080032349,
+      "other_voice": "e",
+      "closest_other": 0.43791571259498596
+    },
+    {
+      "meeting": "03-review",
+      "speaker": "e",
+      "id": "03-review-02",
+      "same": 0.8430336117744446,
+      "other_voice": "b",
+      "closest_other": 0.5574408173561096
+    },
+    {
+      "meeting": "04-proposal",
+      "speaker": "a",
+      "id": "04-proposal-00",
+      "same": 0.771466076374054,
+      "other_voice": "b",
+      "closest_other": 0.5764124393463135
+    },
+    {
+      "meeting": "04-proposal",
+      "speaker": "b",
+      "id": "04-proposal-01",
+      "same": 0.8379328846931458,
+      "other_voice": "a",
+      "closest_other": 0.574661135673523
+    },
+    {
+      "meeting": "04-proposal",
+      "speaker": "c",
+      "id": "04-proposal-04",
+      "same": 0.8669334650039673,
+      "other_voice": "b",
+      "closest_other": 0.6766401529312134
+    },
+    {
+      "meeting": "04-proposal",
+      "speaker": "d",
+      "id": "04-proposal-05",
+      "same": 0.853518009185791,
+      "other_voice": "e",
+      "closest_other": 0.4806266725063324
+    },
+    {
+      "meeting": "05-budget",
+      "speaker": "a",
+      "id": "05-budget-00",
+      "same": 0.7755488753318787,
+      "other_voice": "b",
+      "closest_other": 0.6181992888450623
+    },
+    {
+      "meeting": "05-budget",
+      "speaker": "c",
+      "id": "05-budget-01",
+      "same": 0.8630834817886353,
+      "other_voice": "a",
+      "closest_other": 0.5462428331375122
+    },
+    {
+      "meeting": "05-budget",
+      "speaker": "d",
+      "id": "05-budget-04",
+      "same": 0.86073237657547,
+      "other_voice": "c",
+      "closest_other": 0.44683361053466797
+    },
+    {
+      "meeting": "05-budget",
+      "speaker": "e",
+      "id": "05-budget-02",
+      "same": 0.7918016910552979,
+      "other_voice": "b",
+      "closest_other": 0.545013427734375
+    },
+    {
+      "meeting": "06-hiring",
+      "speaker": "a",
+      "id": "06-hiring-01",
+      "same": 0.8049156665802002,
+      "other_voice": "b",
+      "closest_other": 0.6590018272399902
+    },
+    {
+      "meeting": "06-hiring",
+      "speaker": "b",
+      "id": "06-hiring-02",
+      "same": 0.8920539021492004,
+      "other_voice": "a",
+      "closest_other": 0.6018203496932983
+    },
+    {
+      "meeting": "06-hiring",
+      "speaker": "d",
+      "id": "06-hiring-04",
+      "same": 0.807756781578064,
+      "other_voice": "e",
+      "closest_other": 0.44383689761161804
+    },
+    {
+      "meeting": "06-hiring",
+      "speaker": "e",
+      "id": "06-hiring-00",
+      "same": 0.8179834485054016,
+      "other_voice": "b",
+      "closest_other": 0.45331305265426636
+    },
+    {
+      "meeting": "07-spec",
+      "speaker": "a",
+      "id": "07-spec-00",
+      "same": 0.7840957045555115,
+      "other_voice": "c",
+      "closest_other": 0.6054717898368835
+    },
+    {
+      "meeting": "07-spec",
+      "speaker": "c",
+      "id": "07-spec-01",
+      "same": 0.8580605983734131,
+      "other_voice": "b",
+      "closest_other": 0.5606984496116638
+    },
+    {
+      "meeting": "07-spec",
+      "speaker": "d",
+      "id": "07-spec-02",
+      "same": 0.8701040148735046,
+      "other_voice": "c",
+      "closest_other": 0.46620234847068787
+    },
+    {
+      "meeting": "07-spec",
+      "speaker": "f",
+      "id": "07-spec-04",
+      "same": 0.8432348966598511,
+      "other_voice": "e",
+      "closest_other": 0.20365016162395477
+    },
+    {
+      "meeting": "07-spec",
+      "speaker": "g",
+      "id": "07-spec-05",
+      "same": 0.6915796995162964,
+      "other_voice": "f",
+      "closest_other": 0.19917215406894684
+    },
+    {
+      "meeting": "08-sales",
+      "speaker": "a",
+      "id": "08-sales-01",
+      "same": 0.7310936450958252,
+      "other_voice": "b",
+      "closest_other": 0.5710071325302124
+    },
+    {
+      "meeting": "08-sales",
+      "speaker": "b",
+      "id": "08-sales-02",
+      "same": 0.7925018072128296,
+      "other_voice": "c",
+      "closest_other": 0.5751650333404541
+    },
+    {
+      "meeting": "08-sales",
+      "speaker": "d",
+      "id": "08-sales-08",
+      "same": 0.8227717876434326,
+      "other_voice": "e",
+      "closest_other": 0.41904520988464355
+    },
+    {
+      "meeting": "08-sales",
+      "speaker": "e",
+      "id": "08-sales-06",
+      "same": 0.8107569217681885,
+      "other_voice": "d",
+      "closest_other": 0.38357144594192505
+    },
+    {
+      "meeting": "08-sales",
+      "speaker": "g",
+      "id": "08-sales-00",
+      "same": 0.8400641679763794,
+      "other_voice": "f",
+      "closest_other": 0.09951047599315643
+    },
+    {
+      "meeting": "09-kickoff",
+      "speaker": "a",
+      "id": "09-kickoff-00",
+      "same": 0.6783983111381531,
+      "other_voice": "b",
+      "closest_other": 0.5223079919815063
+    },
+    {
+      "meeting": "09-kickoff",
+      "speaker": "c",
+      "id": "09-kickoff-01",
+      "same": 0.8451381325721741,
+      "other_voice": "b",
+      "closest_other": 0.7110316157341003
+    },
+    {
+      "meeting": "09-kickoff",
+      "speaker": "d",
+      "id": "09-kickoff-02",
+      "same": 0.7969805002212524,
+      "other_voice": "e",
+      "closest_other": 0.3957248032093048
+    },
+    {
+      "meeting": "09-kickoff",
+      "speaker": "e",
+      "id": "09-kickoff-06",
+      "same": 0.8685214519500732,
+      "other_voice": "b",
+      "closest_other": 0.5094115138053894
+    },
+    {
+      "meeting": "09-kickoff",
+      "speaker": "f",
+      "id": "09-kickoff-05",
+      "same": 0.8707984685897827,
+      "other_voice": "e",
+      "closest_other": 0.22079476714134216
+    },
+    {
+      "meeting": "09-kickoff",
+      "speaker": "g",
+      "id": "09-kickoff-03",
+      "same": 0.7036813497543335,
+      "other_voice": "f",
+      "closest_other": 0.10748820751905441
+    },
+    {
+      "meeting": "10-board",
+      "speaker": "a",
+      "id": "10-board-02",
+      "same": 0.7354317903518677,
+      "other_voice": "b",
+      "closest_other": 0.5954928398132324
+    },
+    {
+      "meeting": "10-board",
+      "speaker": "b",
+      "id": "10-board-03",
+      "same": 0.8629763722419739,
+      "other_voice": "a",
+      "closest_other": 0.5796963572502136
+    },
+    {
+      "meeting": "10-board",
+      "speaker": "c",
+      "id": "10-board-10",
+      "same": 0.8721972703933716,
+      "other_voice": "a",
+      "closest_other": 0.5945165157318115
+    },
+    {
+      "meeting": "10-board",
+      "speaker": "d",
+      "id": "10-board-00",
+      "same": 0.8355852961540222,
+      "other_voice": "c",
+      "closest_other": 0.4093274474143982
+    },
+    {
+      "meeting": "10-board",
+      "speaker": "e",
+      "id": "10-board-06",
+      "same": 0.8470636606216431,
+      "other_voice": "d",
+      "closest_other": 0.4968740940093994
+    },
+    {
+      "meeting": "10-board",
+      "speaker": "g",
+      "id": "10-board-01",
+      "same": 0.7784271240234375,
+      "other_voice": "d",
+      "closest_other": 0.1355026513338089
+    }
+  ]
+}

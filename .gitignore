@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.wav
+*.flac
+*.m4a
+models/
+outputs/
+.DS_Store
+envs/
+*.mp3
+*.opus
+*.ogg
+*.pt
+.pytest_cache/

@@ -1,0 +1,30 @@
+{
+  "a": {
+    "caption": "日本語の話者。30代前半の女性。中音域でやや明るく、落ち着いてはっきり話す。",
+    "seed": 920
+  },
+  "b": {
+    "caption": "A native Japanese woman in her early thirties, middle register, clear vowels, with a gently bright but composed and measured delivery.",
+    "seed": 965
+  },
+  "c": {
+    "caption": "日本語の話者。50代の男性。低めの声で少しざらつきがあり、ゆっくり話す。",
+    "seed": 922
+  },
+  "d": {
+    "caption": "日本語の話者。20代の男性。やや高めの通る声で、軽快に話す。",
+    "seed": 923
+  },
+  "e": {
+    "caption": "A Japanese woman in her sixties. A deep, breathy alto with a faint rasp and a soft and gentle slow delivery.",
+    "seed": 966
+  },
+  "f": {
+    "caption": "日本語の話者。10代後半の女性。高い音域で明るく、歯切れよく短く区切って話す。",
+    "seed": 925
+  },
+  "g": {
+    "caption": "A Japanese senior man with a deep resonant bass, formal careful diction and a warm, steady breath-supported tone.",
+    "seed": 970
+  }
+}

@@ -1,0 +1,29 @@
+[project]
+name = "meeting-speech-bench"
+version = "0.0.1"
+description = "合成した日本語会議音声で音声認識・話者分離を評価する実験コード"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy",
+    "soundfile",
+    "scipy",
+    "psutil",
+    "torch",
+    "torchaudio",
+    "pyannote.audio>=4.0",
+    "mlx-whisper",
+    "transformers",
+    "meeteval",
+    "pyroomacoustics",
+    "matplotlib==3.11.2",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
